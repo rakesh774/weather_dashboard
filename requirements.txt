@@ -1,0 +1,8 @@
+# React Weather Dashboard dependencies
+react@^18.3.1
+react-dom@^18.3.1
+vite@^5.4.1
+@vitejs/plugin-react@^4.5.2
+
+# Install with:
+# npm install
